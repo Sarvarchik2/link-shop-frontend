@@ -1,0 +1,1079 @@
+{
+    "nav": {
+        "home": "Bosh sahifa",
+        "features": "Xususiyatlar",
+        "solutions": "Yechimlar",
+        "pricing": "Narxlar",
+        "clients": "Mijozlar",
+        "login": "Kirish",
+        "profile": "Profil",
+        "create_shop": "Do'kon ochish",
+        "cart": "Savatcha",
+        "products": "Mahsulotlar",
+        "orders": "Buyurtmalar",
+        "favorites": "Sevimlilar",
+        "register": "Ro'yxatdan o'tish",
+        "shop": "Do'kon"
+    },
+    "home": {
+        "hero": {
+            "title_1": "O'z mahsulotlaringizni",
+            "title_2": "platformamizda soting",
+            "subtitle": "Biznesingizni avtomat imkoniyatlar bilan boshqaring. LinkShop bilan minutlar ichida o'z internet-do'koningizni yarating",
+            "start_free": "Bepul boshlash",
+            "demo_video": "Demo video"
+        },
+        "features": {
+            "title": "Zamonaviy elektron tijoratning barcha imkoniyatlari",
+            "subtitle": "Bizning vositalar to'plami zamonaviy elektron tijoratning har bir jihatini qamrab oladi"
+        },
+        "features_new": {
+            "title": "O'sish uchun kerak bo'lgan barcha narsa. Bir tizimda.",
+            "subtitle": "Bizning vositalar to'plami zamonaviy elektron tijoratning har bir jihatini qamrab oladi.",
+            "smart_warehouse": {
+                "title": "Aqlli ombor",
+                "desc": "Real vaqt rejimida qoldiqlarni kuzatish. Kam zaxira haqida avtomatik bildirishnomalar.",
+                "table": {
+                    "product": "Mahsulot",
+                    "status": "Holat"
+                }
+            },
+            "analytics": {
+                "title": "Analitika",
+                "desc": "Chuqur tahlillar."
+            },
+            "speed": {
+                "title": "Tezlik",
+                "desc": "Yashin tezligida yuklash uchun optimallashtirilgan."
+            },
+            "sync": {
+                "title": "Avto-Sinxronizatsiya",
+                "desc": "Ombordagi o'zgarishlar darhol vitrinada aks etadi. Hech qanday kechikishlarsiz."
+            }
+        },
+        "timeline": {
+            "title": "Sotuvga yo'l",
+            "step1": {
+                "title": "Hisob yarating",
+                "desc": "30 soniyada ro'yxatdan o'ting. Kredit karta talab qilinmaydi."
+            },
+            "step2": {
+                "title": "Mahsulotlarni yuklang",
+                "desc": "Excel orqali import qiling yoki qo'lda qo'shing. Rasmlarni yuklang."
+            },
+            "step3": {
+                "title": "Sotishni boshlang",
+                "desc": "Do'koningizni nashr qiling va birinchi buyurtmalarni darhol qabul qiling."
+            }
+        },
+        "pricing": {
+            "title": "Tarif rejalari",
+            "subtitle": "Shaffof narxlar. Yashirin to'lovlar yo'q.",
+            "unavailable": "Tarif rejalari vaqtincha mavjud emas",
+            "loading": "Tariflar yuklanmoqda...",
+            "month": "oy",
+            "select": "Tanlash",
+            "contact": "Biz bilan bog'lanish",
+            "unlimited": "Cheksiz",
+            "products": "ta mahsulot",
+            "days": "kun"
+        },
+        "offers": {
+            "title": "Maxsus takliflar",
+            "subtitle": "Qo'shimcha xizmatlar va yechimlar",
+            "email": "Email",
+            "phone": "Telefon"
+        }
+    },
+    "footer": {
+        "contacts": "Aloqa",
+        "followUs": "Biz ijtimoiy tarmoqlarda",
+        "desc": "Zamonaviy savdo uchun operatsion tizim. Tadbirkorlarga tezroq o'sishga yordam beradigan vositalarni yaratamiz.",
+        "rights": "© 6 LinkShop Technologies Inc. Barcha huquqlar himoyalangan.",
+        "product": {
+            "title": "Mahsulot",
+            "features": "Imkoniyatlar",
+            "integrations": "Integratsiyalar",
+            "templates": "Andozalar",
+            "roadmap": "Yo'l xaritasi"
+        },
+        "company": {
+            "title": "Kompaniya",
+            "about": "Biz haqimizda",
+            "careers": "Karyera",
+            "blog": "Blog",
+            "brand": "Brend"
+        },
+        "legal": {
+            "title": "Huquqiy",
+            "privacy": "Maxfiylik",
+            "terms": "Shartlar",
+            "cookie": "Cookie siyosati"
+        }
+    },
+    "cart": {
+        "title": "Savatcha",
+        "empty_title": "Savatchangiz bo'sh",
+        "empty_text": "Boshlash uchun mahsulotlar qo'shing",
+        "continue_shopping": "Xaridni davom ettirish",
+        "total": "Jami",
+        "checkout": "Buyurtma berish",
+        "login_required": "Buyurtma berish uchun tizimga kiring",
+        "loginRequired": "Savatga qo'shish uchun tizimga kiring",
+        "addedToCart": "Savatga qo'shildi!",
+        "addedToFavorites": "Sevimlilarga qo'shildi!",
+        "removedFromFavorites": "Sevimlilardan o'chirildi"
+    },
+    "favorites": {
+        "title": "Sevimlilar",
+        "subtitle": "Sizning sevimli mahsulotlaringiz",
+        "empty_title": "Sevimlilar ro'yxati bo'sh",
+        "empty_text": "Yoqtirgan mahsulotlaringizni qo'shing!",
+        "explore_button": "Mahsulotlarni ko'rish"
+    },
+    "auth": {
+        "login_title": "Kirish",
+        "register_title": "Ro'yxatdan o'tish",
+        "login_subtitle": "Akkauntingizga kiring",
+        "register_subtitle": "Akkaunt yarating va xarid qilishni boshlang",
+        "login_button": "Kirish",
+        "register_button": "Ro'yxatdan o'tish",
+        "phone_label": "Telefon raqam",
+        "password_label": "Parol",
+        "first_name_label": "Ism",
+        "last_name_label": "Familiya",
+        "logging_in": "Kirilmoqda...",
+        "registering": "Ro'yxatdan o'tilmoqda...",
+        "no_account": "Akkauntingiz yo'qmi?",
+        "have_account": "Allaqachon akkauntingiz bormi?",
+        "register_link_text": "Ro'yxatdan o'tish",
+        "login_link_text": "Kirish",
+        "shop_promo": "Do'kon ochmoqchimisiz?",
+        "create_shop_link": "Do'kon yaratish",
+        "phone_placeholder": "+998901234567",
+        "password_placeholder": "••••••••",
+        "name_placeholder": "Ivan",
+        "lastname_placeholder": "Ivanov",
+        "validation": {
+            "required": "Barcha maydonlarni to'ldiring",
+            "login_error": "Telefon raqam yoki parol noto'g'ri",
+            "register_error": "Ro'yxatdan o'tishda xatolik. Bu raqam ro'yxatdan o'tgan bo'lishi mumkin."
+        }
+    },
+    "common": {
+        "activated": "faollashtirildi",
+        "deactivated": "faolsizlantirildi",
+        "loading": "Yuklanmoqda...",
+        "error": "Xatolik yuz berdi",
+        "success": "Muvaffaqiyatli",
+        "save": "Saqlash",
+        "cancel": "Bekor qilish",
+        "delete": "O'chirish",
+        "edit": "Tahrirlash",
+        "create": "Yaratish",
+        "actions": "Amallar",
+        "search": "Qidiruv",
+        "filter": "Filtrlash",
+        "back": "Orqaga",
+        "close": "Yopish",
+        "sending": "Yuborilmoqda...",
+        "panel": "Boshqaruv paneli",
+        "analytics": "Analitika",
+        "logout": "Chiqish",
+        "next": "Keyingi",
+        "yes": "Ha",
+        "no": "Yo'q",
+        "showing": "Ko'rsatilmoqda",
+        "of": "dan",
+        "page": "Sahifa"
+    },
+    "periods": {
+        "today": "Bugun",
+        "week": "Bu hafta",
+        "month": "Bu oy",
+        "all": "Barcha vaqt"
+    },
+    "revenue": "Tushum",
+    "totalOrders": "Jami buyurtmalar",
+    "clients": "Mijozlar",
+    "ordersByStatus": "Holat bo'yicha buyurtmalar",
+    "status": {
+        "pending": "Kutilmoqda",
+        "processing": "Jarayonda",
+        "shipping": "Yetkazilmoqda",
+        "delivered": "Yetkazildi",
+        "cancelled": "Bekor qilindi",
+        "trial": "Sinov davri",
+        "active": "Faol",
+        "expired": "Tugagan"
+    },
+    "generalStats": "Umumiy ko'rsatkichlar",
+    "periodLabel": {
+        "today": "Bugungi",
+        "week": "Haftalik",
+        "month": "Oylik",
+        "total": "Umumiy"
+    },
+    "ordersPage": {
+        "title": "Buyurtmalar",
+        "subtitle": "Do'kon buyurtmalarini boshqarish",
+        "empty": "Buyurtmalar topilmadi",
+        "delivery": "Yetkazib berish",
+        "payment": "To'lov",
+        "items": "Mahsulotlar",
+        "notes": "Izohlar",
+        "recipient": "Qabul qiluvchi",
+        "phone": "Telefon",
+        "city": "Shahar",
+        "address": "Manzil",
+        "cash": "Naqd",
+        "card": "Karta",
+        "qty": "Soni",
+        "statusUpdateSuccess": "Buyurtma holati yangilandi!",
+        "statusUpdateError": "Xatolik yuz berdi"
+    },
+    "categoriesPage": {
+        "title": "Kategoriyalar",
+        "subtitle": "Kategoriyalarni boshqarish",
+        "add": "Kategoriya qo'shish",
+        "empty": "Kategoriyalar topilmadi",
+        "deleteConfirm": "Haqiqatan ham ushbu kategoriyani o'chirmoqchimisiz?",
+        "deleteSuccess": "Kategoriya o'chirildi",
+        "nameLabel": "Kategoriya nomi",
+        "namePlaceholder": "masalan, Quyosh ko'zoynaklari",
+        "imageLabel": "Kategoriya rasmi",
+        "imageHelp": "Rasmni ushbu hududga torting yoki yuklash uchun bosing",
+        "orUrl": "yoki URL kiriting",
+        "createBtn": "Kategoriya yaratish"
+    },
+    "brandsPage": {
+        "title": "Brendlar",
+        "subtitle": "Do'kon brendlarini boshqarish",
+        "add": "Brend qo'shish",
+        "empty": "Brendlar topilmadi",
+        "deleteConfirm": "Haqiqatan ham ushbu brendni o'chirmoqchimisiz?",
+        "deleteSuccess": "Brend o'chirildi",
+        "nameLabel": "Brend nomi",
+        "namePlaceholder": "masalan, Ray-Ban",
+        "logoLabel": "Brend logotipi",
+        "orUrl": "yoki URL kiriting",
+        "createBtn": "Brend yaratish"
+    },
+    "languages": {
+        "uz": "O'zbekcha",
+        "ru": "Русский",
+        "en": "English"
+    },
+    "productsPage": {
+        "title": "Mahsulotlar",
+        "subtitle": "Do'kon mahsulotlarini boshqarish",
+        "titleEdit": "Mahsulotni tahrirlash",
+        "titleNew": "Yangi mahsulot",
+        "emptyTitle": "Mahsulotlar yo'q",
+        "emptyDesc": "Birinchi mahsulotni qo'shishdan boshlang",
+        "searchPlaceholder": "Mahsulotlarni qidirish...",
+        "sort": {
+            "newest": "Eng yangilari",
+            "oldest": "Eng eskilari",
+            "priceLow": "Narx: Arzonroq",
+            "priceHigh": "Narx: Qimmatroq",
+            "nameAz": "Nom: A-Z",
+            "nameZa": "Nom: Z-A",
+            "soldHigh": "Ko'p sotilganlar",
+            "stockLow": "Kam qolganlar"
+        },
+        "sold": "sotildi",
+        "inStock": "sotuvda",
+        "outOfStock": "Sotuvda yo'q",
+        "deleteConfirm": "Ushbu mahsulotni o'chirishga ishonchingiz komilmi?",
+        "add": "Qo'shish",
+        "basicInfo": "Asosiy ma'lumotlar",
+        "loading": "Mahsulot ma'lumotlari yuklanmoqda...",
+        "nameLabel": "Mahsulot nomi",
+        "descriptionLabel": "Tavsif",
+        "categoryLabel": "Kategoriya",
+        "brandLabel": "Brend",
+        "priceLabel": "Narx ($)",
+        "discountLabel": "Chegirma (%)",
+        "discountHelp": "Chegirma foizini kiriting (0-100)",
+        "imagesTitle": "Rasmlar",
+        "variantsTitle": "Mahsulot variantlari",
+        "variantsHelp": "O'lcham va rang kombinatsiyalarini ombordagi soni bilan qo'shing",
+        "sizePlaceholder": "O'lcham",
+        "colorPlaceholder": "Rang",
+        "stockPlaceholder": "Ombor",
+        "addVariantBtn": "+ Variant qo'shish",
+        "saveBtn": "O'zgarishlarni saqlash",
+        "createBtn": "Mahsulot yaratish",
+        "saving": "Saqlanmoqda...",
+        "cancel": "Bekor qilish",
+        "backToProfile": "Profilga qaytish",
+        "shopInfoError": "Xato: do'kon ma'lumotlarini yuklab bo'lmadi",
+        "uploadText": "Rasmlarni bosing yoki sudrab tashlang",
+        "uploadHint": "PNG, JPG 5MB gacha",
+        "orUrl": "yoki URL orqali qo'shing",
+        "addBtn": "Qo'shish",
+        "mainBadge": "Asosiy",
+        "makeMain": "Asosiy qilish",
+        "remove": "O'chirish",
+        "uploading": "Rasmlar yuklanmoqda...",
+        "example": "masalan",
+        "descriptionPlaceholder": "Mahsulot tavsifi...",
+        "limitReachedTitle": "Mahsulotlar limiti tugadi",
+        "limitReachedDesc": "Siz tarif rejangiz bo'yicha maksimal ({limit}) mahsulotlar soniga yetdingiz. Yangi mahsulot qo'shish uchun eskilarni o'chiring yoki tarifingizni yangilang.",
+        "upgradePlan": "Tarifni yangilash"
+    },
+    "add": "Qo'shish",
+    "store": {
+        "brands": "Brendlar",
+        "viewAll": "Hammasi",
+        "recommended": "Tavsiya etilgan mahsulotlar",
+        "loadingProducts": "Mahsulotlar yuklanmoqda...",
+        "viewAllProducts": "Barcha mahsulotlarni ko'rish",
+        "productsTitle": "Mahsulotlar",
+        "allCategories": "Barcha kategoriyalar",
+        "allBrands": "Barcha brendlar",
+        "noProducts": "Mahsulotlar topilmadi"
+    },
+    "product": {
+        "loading": "Mahsulot ma'lumotlari yuklanmoqda...",
+        "selectColor": "Rangni tanlang",
+        "selectSize": "O'lchamni tanlang",
+        "description": "Tavsif",
+        "brand": "Brend",
+        "category": "Kategoriya",
+        "addToCart": "SAVATGA QO'SHISH",
+        "soldOut": "TUGADI",
+        "outOfStock": "Sotuvda yo'q",
+        "lowStock": "Shoshiling! {count} ta qoldi",
+        "inStock": "Sotuvda: {count} ta",
+        "preorderConfig": "Tanlangan konfiguratsiya:",
+        "submitPreorder": "Oldindan buyurtma berish",
+        "relatedProducts": "Sizga yoqishi mumkin",
+        "selectVariant": "Variantni tanlang",
+        "preorder": "Oldindan buyurtma"
+    },
+    "admin": {
+        "intro": "Xush kelibsiz",
+        "welcome": "Boshqaruv paneliga xush kelibsiz",
+        "panel": "Boshqaruv paneli",
+        "analytics": "Analitika",
+        "overview": "Umumiy ko'rinish",
+        "shop": "Do'kon",
+        "viewShop": "Do'konni ko'rish",
+        "settings": "Sozlamalar",
+        "logout": "Chiqish",
+        "banner": "Banner",
+        "yourPlan": "Sizning rejangiz",
+        "usage": "Foydalanish",
+        "limitWarning": "Limitga yaqinlashyapsiz",
+        "aboutShop": "Do'kon haqida",
+        "delivery": "Yetkazib berish",
+        "deliverySettingsSubtitle": "Do'koningiz uchun yetkazib berish narxlarini sozlang",
+        "deliveryType": "Yetkazib berish turi",
+        "deliveryFree": "Bepul yetkazib berish",
+        "deliveryFreeDesc": "Xaridorlar uchun yetkazib berish bepul bo'ladi",
+        "deliveryFixed": "Fikslashgan narx",
+        "deliveryFixedDesc": "Barcha hududlar uchun bir xil narx",
+        "deliveryRegional": "Hududiy narxlar",
+        "deliveryRegionalDesc": "Har bir hudud uchun alohida narx belgilash",
+        "deliveryPrice": "Narx",
+        "deliveryRegionalInfo": "Ro'yxatda yo'q hududlar uchun 'Boshqa' narxi qo'llaniladi",
+        "domain": "Domen",
+        "subscription": "Obuna",
+        "periods": {
+            "today": "Bugun",
+            "week": "Hafta",
+            "month": "Oy",
+            "all": "Barcha vaqt"
+        },
+        "status": {
+            "active": "Faol",
+            "trial": "Sinov rejimi",
+            "expired": "Yakunlangan",
+            "cancelled": "Bekor qilingan",
+            "pending": "Kutilmoqda",
+            "processing": "Jarayonda",
+            "shipping": "Yetkazilmoqda",
+            "delivered": "Yetkazildi"
+        },
+        "dashboard": "Boshqaruv paneli",
+        "products": "Mahsulotlar",
+        "categories": "Kategoriyalar",
+        "orders": "Buyurtmalar",
+        "addProduct": "Mahsulot qo'shish",
+        "editProduct": "Mahsulotni tahrirlash",
+        "basicInfo": "Asosiy ma'lumot",
+        "images": "Rasmlar",
+        "variants": "Variantlar",
+        "productName": "Mahsulot nomi",
+        "productNameUz": "Mahsulot nomi (O'zbekcha)",
+        "productNameRu": "Mahsulot nomi (Ruscha)",
+        "productNameEn": "Mahsulot nomi (Inglizcha)",
+        "description": "Tavsif",
+        "descriptionUz": "Tavsif (O'zbekcha)",
+        "descriptionRu": "Tavsif (Ruscha)",
+        "descriptionEn": "Tavsif (Inglizcha)",
+        "price": "Narx",
+        "discount": "Chegirma",
+        "discountHint": "Chegirma foizini kiriting (0-100)",
+        "stock": "Ombor",
+        "image": "Rasm",
+        "category": "Kategoriya",
+        "categoryUz": "Kategoriya (O'zbekcha)",
+        "categoryRu": "Kategoriya (Ruscha)",
+        "categoryEn": "Kategoriya (Inglizcha)",
+        "brand": "Brend",
+        "brandUz": "Brend (O'zbekcha)",
+        "brandRu": "Brend (Ruscha)",
+        "brandEn": "Brend (Inglizcha)",
+        "uploadImages": "Rasmlarni yuklash yoki sudrab olib keling",
+        "uploadHint": "PNG, JPG 5MB gacha",
+        "orAddUrl": "yoki URL orqali qo'shing",
+        "addUrl": "Qo'shish",
+        "addVariant": "+ Variant qo'shish",
+        "variantsHint": "O'lcham va rang kombinatsiyalarini ombor miqdori bilan qo'shing",
+        "size": "O'lcham",
+        "color": "Rang",
+        "selectColor": "Rangni tanlang",
+        "creating": "Yaratilmoqda...",
+        "saving": "Saqlanmoqda...",
+        "createProduct": "Mahsulot yaratish",
+        "saveChanges": "O'zgarishlarni saqlash",
+        "mainImage": "Asosiy",
+        "setAsMain": "Asosiy qilish",
+        "uploading": "Yuklanmoqda...",
+        "loadingProduct": "Mahsulot ma'lumotlari yuklanmoqda...",
+        "errorLoadingBrands": "Brendlarni yuklashda xatolik",
+        "errorLoadingCategories": "Kategoriyalarni yuklashda xatolik",
+        "selectBrand": "Brendni tanlang",
+        "selectCategory": "Kategoriyani tanlang",
+        "loadingBrands": "Brendlar yuklanmoqda...",
+        "loadingCategories": "Kategoriyalar yuklanmoqda...",
+        "ordersPage": {
+            "title": "Buyurtmalar",
+            "subtitle": "Do'kon buyurtmalarini boshqarish",
+            "empty": "Buyurtmalar hozircha yo'q",
+            "delivery": "Yetkazib berish ma'lumotlari",
+            "recipient": "Qabul qiluvchi",
+            "phone": "Telefon",
+            "city": "Shahar",
+            "address": "Manzil",
+            "payment": "To'lov ma'lumotlari",
+            "cash": "Naqd pul",
+            "card": "Karta orqali",
+            "items": "Buyurtma tarkibi",
+            "qty": "Soni",
+            "notes": "Izohlar",
+            "statusUpdateSuccess": "Buyurtma holati yangilandi",
+            "statusUpdateError": "Xatolik: Holatni yangilab bo'lmadi"
+        },
+        "periodLabel": {
+            "today": "Bugungi",
+            "week": "Haftalik",
+            "month": "Oylik",
+            "total": "Umumiy"
+        },
+        "ordersByStatus": "Holat bo'yicha buyurtmalar",
+        "generalStats": "Umumiy statistika",
+        "selectPlan": "Rejani tanlash",
+        "upgrade": "Yangilash",
+        "subscriptionPage": {
+            "title": "Obuna",
+            "pageTitle": "Obunani tanlash",
+            "pageSubtitle": "Biznesingizga mos rejani tanlang",
+            "current": "Joriy obuna",
+            "requestPending": "So'rov ko'rib chiqilmoqda",
+            "requestSent": "So'rov yuborildi",
+            "requestNote": "Sizning so'rovingiz administratorga yuborildi. Iltimos, rejangiz tasdiqlanishini kuting.",
+            "labels": {
+                "plan": "REJA",
+                "duration": "MUDDAT",
+                "sent": "YUBORILDI",
+                "price": "NARX",
+                "expires": "TUGASH MUDDATI",
+                "daysLeft": "QOLGAN KUNLAR",
+                "products": "MAHSULOTLAR"
+            },
+            "actions": {
+                "renew": "Obunani uzaytirish",
+                "cancel": "Obunani bekor qilish",
+                "upgrade": "Yangilash",
+                "select": "Rejani tanlash",
+                "sending": "Yuborilmoqda..."
+            },
+            "availablePlans": "Mavjud rejalar",
+            "availablePlansDesc": "Rejani tanlang va so'rov yuboring. Platforma administratori to'lovdan so'ng obunani faollashtirish uchun siz bilan bog'lanadi.",
+            "popular": "Ommabop",
+            "month": "/oy",
+            "selectDuration": "Muddatni tanlang:",
+            "priceFor": "Narx ({duration} {unit}):",
+            "discount": "Chegirma",
+            "total": "Jami:",
+            "specialOffers": "Maxsus takliflar",
+            "specialOffersDesc": "Qo'shimcha xizmatlar va yechimlar",
+            "contact": {
+                "email": "Yozish",
+                "call": "Qo'ng'iroq qilish"
+            },
+            "importantInfo": "Muhim ma'lumot",
+            "infoList": {
+                "trial": "Sinov muddati do'kon yaratilgandan so'ng 30 kun davom etadi",
+                "suspension": "Sinov muddati tugagandan so'ng do'kon faoliyati to'xtatiladi",
+                "activation": "Obunani faollashtirish uchun tanlangan rejaga so'rov yuboring",
+                "payment": "Platforma administratori to'lov va faollashtirish uchun siz bilan bog'lanadi",
+                "renewal": "Faollashtirilgandan so'ng obuna avtomatik ravishda uzaytiriladi yoki qo'lda uzaytirishni so'rashingiz mumkin"
+            },
+            "modals": {
+                "renewTitle": "Obunani uzaytirish",
+                "renewDesc": "Obunani uzaytirish uchun reja va muddatni tanlang:",
+                "selectPlan": "Obuna rejasi",
+                "cancelTitle": "Obunani bekor qilish",
+                "cancelConfirm": "Obunani bekor qilishga ishonchingiz komilmi?",
+                "cancelWarning": "Obuna bekor qilingandan so'ng do'koningiz faolsizlantiriladi va platforma imkoniyatlaridan foydalana olmaysiz.",
+                "reason": "Bekor qilish sababi (ixtiyoriy)",
+                "reasonPlaceholder": "Bekor qilish sababini ko'rsating...",
+                "confirmCancel": "Bekor qilishni tasdiqlash",
+                "sendRequest": "So'rov yuborish",
+                "savings": "Siz tejamokdasiz"
+            },
+            "status": {
+                "trial": "Sinov muddati",
+                "active": "Faol",
+                "expired": "Tugagan",
+                "cancelled": "Bekor qilingan",
+                "free": "Bepul"
+            },
+            "months": {
+                "one": "oy",
+                "few": "oy",
+                "many": "oy"
+            }
+        }
+    },
+    "platformAdmin": {
+        "dashboard": {
+            "title": "Boshqaruv paneli",
+            "subtitle": "Platformani boshqarish",
+            "welcome": "Platforma boshqaruv paneliga xush kelibsiz",
+            "refresh": "Yangilash",
+            "error": "Xatolik yuz berdi",
+            "loading": "Yuklanmoqda...",
+            "stats": {
+                "totalShops": "Jami do'konlar",
+                "activeShops": "Faol do'konlar",
+                "revenue": "Tushum",
+                "users": "Foydalanuvchilar"
+            }
+        },
+        "requests": {
+            "title": "Obuna so'rovlari",
+            "empty": "Kutilayotgan so'rovlar yo'q",
+            "plan": "Reja",
+            "duration": "Davomiyligi",
+            "notes": "Izohlar",
+            "approved": "So'rov tasdiqlandi",
+            "rejected": "So'rov rad etildi"
+        },
+        "shops": {
+            "title": "Do'konlarni boshqarish",
+            "subtitle": "Platformadagi barcha do'konlar",
+            "total": "Jami do'konlar",
+            "active": "Faol",
+            "trial": "Sinov davri",
+            "expired": "Muddati tugagan",
+            "search": "Nom, slug yoki egasi bo'yicha qidirish...",
+            "filterStatus": "Barcha statuslar",
+            "filterActive": "Barcha do'konlar",
+            "onlyActive": "Faqat faollar",
+            "onlyInactive": "Faqat nofaollar",
+            "clear": "Tozalash",
+            "notFound": "Do'konlar topilmadi",
+            "export": "Eksport",
+            "cancelled": "Bekor qilingan",
+            "details": "Batafsil",
+            "activate": "Faollashtirish",
+            "deactivate": "Faolsizlantirish",
+            "subscription": "Obuna",
+            "expiresToday": "Bugun tugaydi",
+            "expiresTomorrow": "Ertaga tugaydi",
+            "daysLeft": "{days} kun",
+            "subscriptionManagement": "Obunani boshqarish",
+            "currentPlan": "Joriy tarif rejasi",
+            "currentStatus": "Joriy holat",
+            "history": "So'rovlar tarixi",
+            "quickActions": {
+                "month1": "+1 oy",
+                "month3": "+3 oy",
+                "month6": "+6 oy",
+                "year1": "+1 yil"
+            },
+            "table": {
+                "name": "Nomi",
+                "slug": "Slug",
+                "owner": "Egasi",
+                "plan": "Reja",
+                "status": "Obuna holati",
+                "expires": "Tugash vaqti",
+                "created": "Yaratilgan sana",
+                "isActive": "Faol",
+                "actions": "Amallar"
+            }
+        },
+        "users": {
+            "title": "Foydalanuvchilarni boshqarish",
+            "subtitle": "Platformadagi barcha ro'yxatdan o'tgan foydalanuvchilar",
+            "total": "Jami foydalanuvchilar",
+            "admins": "Platforma adminlari",
+            "shopOwners": "Do'kon egalari",
+            "regular": "Oddiy foydalanuvchilar",
+            "search": "Ism yoki telefon bo'yicha qidirish...",
+            "filterRole": "Barcha rollar",
+            "roles": {
+                "admin": "Platforma admini",
+                "owner": "Do'kon egasi",
+                "user": "Foydalanuvchi"
+            },
+            "table": {
+                "id": "ID",
+                "name": "Ism",
+                "phone": "Telefon",
+                "role": "Rol",
+                "shops": "Do'konlar",
+                "orders": "Buyurtmalar",
+                "created": "Ro'yxatdan o'tgan sana",
+                "actions": "Amallar"
+            },
+            "notFound": "Foydalanuvchilar topilmadi"
+        },
+        "plans": {
+            "title": "Obuna rejalari",
+            "subtitle": "Do'konlar uchun obuna rejalarini yaratish va boshqarish",
+            "add": "Reja qo'shish",
+            "create": "Reja yaratish",
+            "edit": "Rejani tahrirlash",
+            "delete": "O'chirish",
+            "save": "Saqlash",
+            "cancel": "Bekor qilish",
+            "empty": "Obuna rejalari hozircha yo'q",
+            "emptySubtitle": "Birinchi obuna rejasini yarating",
+            "card": {
+                "free": "Bepul",
+                "trial": "Sinov",
+                "inactive": "Faol emas",
+                "includes": "Nimalarni o'z ichiga oladi:",
+                "noFeatures": "Funksiyalar ko'rsatilmagan",
+                "products": "Mahsulotlar:",
+                "unlimited": "Cheksiz",
+                "order": "Tartib:",
+                "active": "Faol",
+                "activate": "Faollashtirish",
+                "deactivate": "Faolsizlantirish"
+            },
+            "form": {
+                "name": "Reja nomi",
+                "slug": "Slug",
+                "price": "Narx ($)",
+                "period": "Davr (kunlar)",
+                "maxProducts": "Maksimum mahsulotlar",
+                "description": "Tavsif",
+                "features": "Reja funksiyalari",
+                "addFeature": "Qo'shish",
+                "isTrial": "Sinov davri",
+                "isActive": "Faol",
+                "order": "Ko'rsatish tartibi",
+                "hints": {
+                    "slug": "Noyob identifikator (lotincha, bo'shliqlarsiz)",
+                    "maxProducts": "Cheksiz mahsulotlar uchun bo'sh qoldiring",
+                    "order": "Kichikroq raqam = ro'yxatda yuqoriroq"
+                }
+            },
+            "period": {
+                "day": "kun",
+                "days_2_4": "kun",
+                "days": "kun"
+            }
+        },
+        "status": {
+            "pending": "Ko'rib chiqilmoqda",
+            "approved": "Tasdiqlangan",
+            "rejected": "Rad etilgan"
+        },
+        "actions": {
+            "approve": "Tasdiqlash",
+            "reject": "Rad etish",
+            "viewShop": "Do'kon"
+        },
+        "modal": {
+            "approveTitle": "Obuna so'rovini tasdiqlash",
+            "rejectTitle": "Obuna so'rovini rad etish",
+            "confirmApprove": "Obuna so'rovini tasdiqlashga ishonchingiz komilmi?",
+            "confirmReject": "Obuna so'rovini rad etishga ishonchingiz komilmi?",
+            "notesPlaceholder": "Izohlar...",
+            "reasonPlaceholder": "Rad etish sababi..."
+        }
+    },
+    "offers": {
+        "title": "Takliflarni boshqarish",
+        "subtitle": "Maxsus takliflarni boshqarish (WhiteLabel va boshqalar)",
+        "add": "Taklif qo'shish",
+        "create": "Taklif yaratish",
+        "edit": "Taklifni tahrirlash",
+        "delete": "O'chirish",
+        "empty": "Takliflar hozircha yo'q",
+        "emptySubtitle": "Birinchi taklifni yarating",
+        "card": {
+            "priceByRequest": "Narx so'rov bo'yicha",
+            "inactive": "Faol emas",
+            "order": "Tartib:",
+            "active": "Faol",
+            "activate": "Faollashtirish",
+            "deactivate": "Faolsizlantirish"
+        },
+        "form": {
+            "title": "Sarlavha",
+            "description": "Tavsif",
+            "price": "Narx ($)",
+            "priceText": "Narx matni",
+            "contactText": "Aloqa matni",
+            "email": "Email",
+            "phone": "Telefon",
+            "isActive": "Faol"
+        },
+        "offers": {
+            "title": "Takliflarni boshqarish",
+            "subtitle": "Maxsus takliflarni boshqarish (WhiteLabel va boshqalar)",
+            "add": "Taklif qo'shish",
+            "create": "Taklif yaratish",
+            "edit": "Taklifni tahrirlash",
+            "delete": "O'chirish",
+            "empty": "Takliflar hozircha yo'q",
+            "emptySubtitle": "Birinchi taklifni yarating",
+            "card": {
+                "priceByRequest": "Narx so'rov bo'yicha",
+                "inactive": "Faol emas",
+                "order": "Tartib:",
+                "active": "Faol",
+                "activate": "Faollashtirish",
+                "deactivate": "Faolsizlantirish"
+            },
+            "form": {
+                "title": "Sarlavha",
+                "description": "Tavsif",
+                "price": "Narx ($)",
+                "priceText": "Narx matni",
+                "contactText": "Aloqa matni",
+                "email": "Email",
+                "phone": "Telefon",
+                "isActive": "Faol",
+                "order": "Ko'rsatish tartibi",
+                "hints": {
+                    "price": "Agar narx 'so'rov bo'yicha' bo'lsa, bo'sh qoldiring"
+                }
+            }
+        }
+    },
+    "shopSettings": {
+        "title": "Do'kon sozlamalari",
+        "infoTitle": "Do'kon ma'lumotlari",
+        "infoSubtitle": "Do'kon brendingi va aloqa ma'lumotlarini boshqarish",
+        "basicInfo": "Asosiy ma'lumotlar",
+        "shopName": "Do'kon nomi",
+        "description": "Tavsif",
+        "logo": "Do'kon logotipi",
+        "contacts": "Aloqa",
+        "email": "Email",
+        "phone": "Telefon",
+        "address": "Manzil",
+        "socials": "Ijtimoiy tarmoqlar",
+        "save": "Saqlash",
+        "saved": "Saqlandi",
+        "uploadLogo": "Logotip yuklash"
+    },
+    "checkout": {
+        "title": "Buyurtma berish",
+        "back": "Ortga",
+        "sections": {
+            "delivery": "Yetkazib berish manzili",
+            "payment": "To'lov usuli",
+            "notes": "Izohlar (ixtiyoriy)",
+            "summary": "Buyurtma xulosasi"
+        },
+        "form": {
+            "name": "Qabul qiluvchi ismi",
+            "namePlaceholder": "To'liq ism",
+            "phone": "Telefon raqami",
+            "phonePlaceholder": "+998 90 123 45 67",
+            "city": "Shahar",
+            "selectCity": "Shaharni tanlang",
+            "address": "Yetkazib berish manzili",
+            "addressPlaceholder": "Ko'cha, uy, kvartira...",
+            "notesPlaceholder": "Maxsus ko'rsatmalar..."
+        },
+        "payment": {
+            "cash": {
+                "title": "Naqd pul",
+                "desc": "Qabul qilganda to'lang"
+            },
+            "card": {
+                "title": "Karta orqali",
+                "desc": "Yetkazib berishda karta bilan to'lang"
+            }
+        },
+        "summary": {
+            "subtotal": "Oraliq jami",
+            "shipping": "Yetkazib berish",
+            "free": "Bepul",
+            "total": "Jami",
+            "placeOrder": "BUYURTMA BERISH",
+            "processing": "Jarayonda..."
+        },
+        "validation": {
+            "required": "Iltimos, barcha majburiy maydonlarni to'ldiring"
+        },
+        "success": "Buyurtma muvaffaqiyatli berildi!",
+        "error": "Buyurtma berishda xatolik. Iltimos, qayta urinib ko'ring."
+    },
+    "profile": {
+        "title": "Mening profilim",
+        "id": "Foydalanuvchi ID",
+        "role": "Rol",
+        "roles": {
+            "admin": "Admin",
+            "shopOwner": "Do'kon egasi",
+            "user": "Foydalanuvchi"
+        },
+        "links": {
+            "platformAdmin": "Platforma boshqaruvi",
+            "myShop": "Mening do'konim",
+            "shopAdmin": "Do'kon boshqaruvi",
+            "createShop": "Do'kon yaratish",
+            "customerProfile": "Xaridor profili"
+        },
+        "actions": {
+            "orders": "Buyurtmalarim",
+            "favorites": "Sevimlilar",
+            "cart": "Savatcha",
+            "products": "Mahsulotlar",
+            "logout": "Chiqish"
+        },
+        "info": {
+            "title": "Shaxsiy ma'lumotlar",
+            "firstName": "Ism",
+            "lastName": "Familiya",
+            "phone": "Telefon raqam",
+            "phoneChangeHint": "Telefon raqamni o'zgartirib bo'lmaydi"
+        },
+        "shops": {
+            "title": "Mening do'konlarim",
+            "status": {
+                "trial": "Sinov davri",
+                "active": "Faol",
+                "expired": "Muddati tugagan",
+                "cancelled": "Bekor qilingan"
+            },
+            "expires": {
+                "expired": "Iste'mol muddati tugagan",
+                "today": "Bugun tugaydi",
+                "tomorrow": "Ertaga tugaydi",
+                "days": "{days} kunda tugaydi",
+                "date": "{date} gacha"
+            },
+            "actions": {
+                "open": "Do'konni ochish",
+                "admin": "Boshqaruv",
+                "subscription": "Obuna"
+            }
+        },
+        "shopPromo": {
+            "title": "Do'kon egasi profili",
+            "desc": "Ushbu profil do'kon egalari uchun. Agar do'kon yaratmoqchi bo'lsangiz, quyidagi tugmani bosing.",
+            "redirect": "Agar xaridor bo'lsangiz, xaridor profiliga o'ting"
+        }
+    },
+    "orders": {
+        "title": "Mening buyurtmalarim",
+        "search": "Buyurtma ID bo'yicha qidirish...",
+        "empty": {
+            "title": "Hozircha buyurtmalar yo'q",
+            "subtitle": "Xarid qilganingizdan so'ng buyurtmalaringiz shu yerda ko'rinadi",
+            "action": "Xarid qilishni boshlash"
+        },
+        "card": {
+            "order": "Buyurtma",
+            "qty": "Soni",
+            "total": "Jami",
+            "details": "Batafsil",
+            "hide": "Yashirish",
+            "moreProducts": "+{count} ta mahsulot"
+        },
+        "details": {
+            "status": "Buyurtma holati",
+            "delivery": "Yetkazib berish manzili",
+            "payment": "To'lov usuli",
+            "products": "Mahsulotlar"
+        },
+        "status": {
+            "all": "Hammasi",
+            "pending": "Kutilmoqda",
+            "processing": "Jarayonda",
+            "shipping": "Yetkazilmoqda",
+            "delivered": "Yetkazildi",
+            "cancelled": "Bekor qilindi"
+        },
+        "steps": {
+            "placed": "Buyurtma berildi",
+            "processing": "Jarayonda",
+            "shipping": "Yetkazilmoqda",
+            "delivered": "Yetkazildi"
+        }
+    },
+    "shopRegistration": {
+        "title": "Do'kon yaratish",
+        "subtitle": "O'z do'koningizni platformada ro'yxatdan o'tkazing",
+        "authNotice": "Do'kon yaratish uchun tizimga kirishingiz kerak",
+        "login": "Kirish",
+        "register": "Ro'yxatdan o'tish",
+        "checking": "Tekshirilmoqda...",
+        "alreadyExists": {
+            "title": "Sizda allaqachon do'kon mavjud",
+            "desc": "Bitta akkauntda faqat bitta do'kon yaratish mumkin.",
+            "goToAdmin": "Do'kon boshqaruviga o'tish",
+            "backToProfile": "Profilga qaytish"
+        },
+        "form": {
+            "name": "Do'kon nomi *",
+            "namePlaceholder": "Masalan: Nike Store",
+            "slug": "Do'kon URL manzili (slug) *",
+            "slugPlaceholder": "nike",
+            "slugHint": "Faqat lotin harflari, raqamlar va defis. Masalan: nike, adidas-store",
+            "description": "Tavsif (ixtiyoriy)",
+            "descPlaceholder": "Do'koningiz haqida qisqacha ma'lumot",
+            "logo": "Do'kon logotipi",
+            "logoUrl": "yoki havola orqali",
+            "upload": "Yuklash",
+            "uploading": "Yuklanmoqda...",
+            "divider": "yoki",
+            "logoHint": "Tavsiya etilgan o'lcham: kengligi 200px gacha",
+            "preview": "Ko'rib chiqish:",
+            "remove": "O'chirish",
+            "submit": "Do'kon yaratish",
+            "submitting": "Yaratilmoqda..."
+        },
+        "info": {
+            "title": "Keyingi qadamlar?",
+            "trial": "Ro'yxatdan o'tgandan so'ng 30 kunlik sinov davri beriladi",
+            "url": "Do'koningiz manzili:",
+            "features": "Mahsulotlar qo'shish va buyurtmalarni boshqarish imkoniyati",
+            "admin": "Boshqaruv paneli profilingizda paydo bo'ladi"
+        },
+        "notifications": {
+            "imageRequired": "Iltimos, rasm tanlang",
+            "sizeLimit": "Fayl hajmi 2MB dan oshmasligi kerak",
+            "shopCreated": "Do'kon muvaffaqiyatli yaratildi",
+            "brandCreationError": "Brend yaratishda xatolik",
+            "addOneImage": "Kamida bitta rasm qo'shing",
+            "productUpdated": "Mahsulot muvaffaqiyatli yangilandi",
+            "errorLoadingData": "Ma'lumotlarni yuklashda xatolik",
+            "loggedOut": "Tizimdan chiqdingiz",
+            "success": "Do'kon muvaffaqiyatli yaratildi!",
+            "error": "Do'kon yaratishda xatolik",
+            "logoSuccess": "Logotip muvaffaqiyatli yuklandi",
+            "logoError": "Logotip yuklashda xatolik"
+        }
+    },
+    "alerts": {
+        "preorder": {
+            "loginRequired": "Oldindan buyurtma berish uchun tizimga kiring",
+            "phoneRequired": "Iltimos, telefon raqamingizni kiriting",
+            "success": "Oldindan buyurtma muvaffaqiyatli rasmiylashtirildi! Mahsulot sotuvga chiqqanda sizni xabardor qilamiz.",
+            "error": "Oldindan buyurtma berishda xato. Iltimos, qayta urinib ko'ring."
+        },
+        "cart": {
+            "loginRequired": "Savatga qo'shish uchun tizimga kiring",
+            "selectColor": "Iltimos, rangni tanlang",
+            "colorOutOfStock": "Bu rang tugagan",
+            "selectSize": "Iltimos, o'lchamni tanlang",
+            "success": "Savatga qo'shildi!"
+        },
+        "favorites": {
+            "loginRequired": "Sevimlilarga qo'shish uchun tizimga kiring"
+        },
+        "shop": {
+            "created": "Do'kon muvaffaqiyatli yaratildi!",
+            "exported": "Ma'lumotlar eksport qilindi",
+            "expiryRequired": "Faol obuna uchun tugash sanasini kiriting",
+            "statusChanged": "Do'kon {status}",
+            "requestTheSame": "Sizda ko'rib chiqilayotgan faol so'rov mavjud",
+            "planRequestSent": "\"{plan}\" rejasiga so'rov yuborildi! Administrator siz bilan bog'lanadi.",
+            "selectPlan": "Obuna rejasini tanlang",
+            "renewalSent": "\"{plan}\" obunasini uzaytirish so'rovi yuborildi!",
+            "subscriptionActivated": "Obuna faollashtirildi",
+            "subscriptionUpdated": "Obuna yangilandi",
+            "subscriptionCancelled": "Obuna muvaffaqiyatli bekor qilindi",
+            "requestError": "So'rov yuborishda xatolik",
+            "renewalError": "Uzaytirish so'rovini yuborishda xatolik",
+            "cancellationError": "Obunani bekor qilishda xatolik",
+            "logoRequired": "Iltimos, rasm tanlang",
+            "fileSize": "Fayl hajmi 2MB dan oshmasligi kerak",
+            "logoUploaded": "Logotip muvaffaqiyatli yuklandi",
+            "logoError": "Logotip yuklashda xato",
+            "imageRequired": "Iltimos, rasm yuklang",
+            "imageUploaded": "Rasm yuklandi!",
+            "imageError": "Rasm yuklashda xato",
+            "fillAll": "Iltimos, barcha maydonlarni to'ldiring",
+            "brandCreationError": "Brend yaratishda xatolik yuz berdi",
+            "brandCreated": "Brend muvaffaqiyatli yaratildi!",
+            "categoryCreated": "Kategoriya muvaffaqiyatli yaratildi!",
+            "productCreated": "Mahsulot muvaffaqiyatli yaratildi!",
+            "productUpdated": "Mahsulot muvaffaqiyatli yangilandi!",
+            "productDeleted": "Mahsulot o'chirildi",
+            "addOneImage": "Iltimos, kamida bitta rasm qo'shing",
+            "errorLoadingData": "Mahsulot ma'lumotlarini yuklashda xato",
+            "errorSaving": "Saqlashda xatolik",
+            "deleteError": "O'chirishda xatolik yuz berdi",
+            "loggedOut": "Siz tizimdan chiqdingiz"
+        },
+        "checkout": {
+            "title": "Buyurtma berish",
+            "back": "Ortga",
+            "sections": {
+                "contact": "Aloqa ma'lumotlari",
+                "delivery": "Yetkazib berish usuli",
+                "payment": "To'lov usuli"
+            }
+        }
+    },
+    "bannerPage": {
+        "title": "Banner",
+        "subtitle": "Do'kon banner sozlamalari",
+        "preview": "Ko'rib chiqish",
+        "previewTitle": "Sarlavha",
+        "previewSubtitle": "Quyi sarlavha",
+        "previewButton": "Tugma",
+        "addBanner": "Banner qo'shish",
+        "editBanner": "Banner tahrirlash",
+        "createBanner": "Banner yaratish",
+        "createFirst": "Birinchi bannerni yaratish",
+        "noBanners": "Bannerlar yo'q",
+        "limitReached": "Banner limiti tugadi",
+        "confirmDelete": "Haqiqatan ham bu bannerni o'chirmoqchimisiz?",
+        "edit": "Banner tahrirlash",
+        "badgeLabel": "Belgi matni",
+        "badgePlaceholder": "YANGI",
+        "titleLabel": "Sarlavha (\\n yangi qator uchun)",
+        "titlePlaceholder": "Yozgi kolleksiya 2024",
+        "subtitleLabel": "Quyi sarlavha",
+        "subtitlePlaceholder": "$299 dan boshlab",
+        "linkPlaceholder": "https://link-shop.uz/collection/summer",
+        "btnTextLabel": "Tugma matni",
+        "btnTextPlaceholder": "Sotib olish",
+        "btnLinkLabel": "Tugma havolasi",
+        "imageUrlLabel": "Rasm URL manzili",
+        "uploadLabel": "Yoki rasmni yuklang",
+        "activeLabel": "Banner faol",
+        "saveBtn": "Bannerni saqlash",
+        "saving": "Saqlanmoqda...",
+        "saved": "Banner saqlandi!"
+    }
+}
